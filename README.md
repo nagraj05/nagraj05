@@ -2,7 +2,7 @@
 
 # Hey, I'm Nagraj 👋
 
-**Software Engineer** · React & Next.js · Nodejs & Python · Building things that work beautifully
+**Software Engineer** · Javascript, Typescript & Python · React & Next.js · Building things that work beautifully
 
 </div>
 
