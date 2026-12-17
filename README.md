@@ -55,6 +55,9 @@
 - 📱 **[Post Planner](https://github.com/nagraj05/post-planner)** - An Android/iOS app to plan your Instagram posts offline.
 - 🔖 **[Bookmarks](https://github.com/nagraj05/bookmarks)** - An Android to save all the links from other apps.
 
+### CLi Tools ⌨️
+- 🖼️ **[Media Sorter](https://pypi.org/project/nagraj-mediasorter/)** - A CLi tool to sort, find media files. 
+
 ## 📫 Get in Touch
 
 I'm always up for interesting projects and conversations.
