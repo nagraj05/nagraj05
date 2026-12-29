@@ -37,6 +37,7 @@
 - 📕 **[Fictioners](https://fictioners.netlify.app/)** - You can download Ebooks and browse Authors.
 - 🎥 **[Cinewars](https://cinewars.vercel.app/)** - Browse and get info about Movies, TV Shows & Celebrities.
 - 😎 **[Portfolio](https://tadingi.vercel.app/)** - Personal Portfolio.
+- ✒️ **[Trauma Dump](https://traumadump.vercel.app/)** - An online journal.
 - 💻 **[iGravity](https://igravity.vercel.app/)** - A Social Media Web with No likes and Finite Feed.
 - 🔗 **[ScaleInfra](https://github.com/nagraj05/scaleinfra.git)** - The Ultimate System Design Simulator.
 - 💰 **[Track my Subscriptions](https://github.com/nagraj05/trackmysubscriptions)** - A web to track all your online subscriptions.
