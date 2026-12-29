@@ -34,10 +34,10 @@
 
 ### Web Apps 🌐
 
-- 📕 **[Fictioners](https://github.com/nagraj05/ebooks-website)** - You can download Ebooks and browse Authors.
-- 🎥 **[Cinewars](https://github.com/nagraj05/themoviesapp)** - Browse and get info about Movies, TV Shows & Celebrities.
+- 📕 **[Fictioners](https://fictioners.netlify.app/)** - You can download Ebooks and browse Authors.
+- 🎥 **[Cinewars](https://cinewars.vercel.app/)** - Browse and get info about Movies, TV Shows & Celebrities.
 - 😎 **[Portfolio](https://tadingi.vercel.app/)** - Personal Portfolio.
-- 💻 **[iGravity](https://github.com/nagraj05/gravity)** - A Social Media Web with No likes and Finite Feed.
+- 💻 **[iGravity](https://igravity.vercel.app/)** - A Social Media Web with No likes and Finite Feed.
 - 🔗 **[ScaleInfra](https://github.com/nagraj05/scaleinfra.git)** - The Ultimate System Design Simulator.
 - 💰 **[Track my Subscriptions](https://github.com/nagraj05/trackmysubscriptions)** - A web to track all your online subscriptions.
 - 🎨 **[Shadcn Registry](https://github.com/nagraj05/shadcn-registry)** - A Collection of Third-party UI Components on the top of Shadcn Library.
