@@ -34,11 +34,11 @@
 
 ### Web Apps 🌐
 
-- 📕 **[Fictioners](https://fictioners.netlify.app/)** - You can download Ebooks and browse Authors.
-- 🎥 **[Cinewars](https://cinewars.vercel.app/)** - Browse and get info about Movies, TV Shows & Celebrities.
+- 📕 **[Fictioners](https://github.com/nagraj05/fictioners)** - You can download Ebooks and browse Authors.
+- 🎥 **[Cinewars](https://github.com/nagraj05/cinewars)** - Browse and get info about Movies, TV Shows & Celebrities.
 - 😎 **[Portfolio](https://tadingi.vercel.app/)** - Personal Portfolio.
-- ✒️ **[Trauma Dump](https://traumadump.vercel.app/)** - An online journal.
-- 💻 **[iGravity](https://igravity.vercel.app/)** - A Social Media Web with No likes and Finite Feed.
+- ✒️ **[Trauma Dump](https://github.com/nagraj05/traumadump)** - An online journal.
+- 💻 **[iGravity](https://github.com/nagraj05/igravity)** - A Social Media Web with No likes and Finite Feed.
 - 🔗 **[ScaleInfra](https://github.com/nagraj05/scaleinfra.git)** - The Ultimate System Design Simulator.
 - 💰 **[Track my Subscriptions](https://github.com/nagraj05/trackmysubscriptions)** - A web to track all your online subscriptions.
 - 🎨 **[Shadcn Registry](https://github.com/nagraj05/shadcn-registry)** - A Collection of Third-party UI Components on the top of Shadcn Library.
@@ -55,6 +55,7 @@
 ### Android Apps 📱
 - 📱 **[Post Planner](https://github.com/nagraj05/post-planner)** - An Android/iOS app to plan your Instagram posts offline.
 - 🔖 **[Bookmarks](https://github.com/nagraj05/bookmarks)** - An Android to save all the links from other apps.
+- 🥇 **[Solo Leveling](https://github.com/nagraj05/solo-levelling-app)** - A habit tracker based on the Solo Leveling Anime.
 
 ### CLi Tools ⌨️
 - 🖼️ **[Media Sorter](https://pypi.org/project/nagraj-mediasorter/)** - A CLi tool to sort, find media files. 
